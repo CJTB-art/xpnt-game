@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exponent Game</title>
+    <link rel="stylesheet" href="style1.css" />
+    <meta name="theme-color" content="#4CAF50" />
+  </head>
+  <body>
+    <!-- HOME SCREEN -->
+    <section id="home" class="screen active fade-in">
+      <div class="center-box">
+        <h1>Exponent Game</h1>
+        <p class="subtitle">
+          🎯 Practice and Master the Laws of Exponents — Learn through Play!
+        </p>
+        <div class="buttons">
+          <button class="primary" id="start-game-btn">▶ Start Game</button>
+          <button class="secondary" id="lesson-btn">📘 Lessons</button>
+          <button class="secondary" id="history-btn">📜 History</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LESSON MENU -->
+    <section id="lesson-menu" class="screen fade-in">
+      <div class="center-box">
+        <h1>📘 Lesson Mode</h1>
+        <p>Select your learning path:</p>
+        <div class="buttons">
+          <button class="primary" id="review-btn">
+            Review: Law Involving Positive Exponents
+          </button>
+          <button class="primary" id="new-topic-btn">
+            New Topic: Zero & Negative Exponents
+          </button>
+        </div>
+        <button class="back-btn">← Home</button>
+      </div>
+    </section>
+
+    <!-- LESSON SELECT -->
+    <section id="lesson-select" class="screen fade-in">
+      <div class="center-box">
+        <h1 id="lesson-title">Lesson</h1>
+        <p>Choose a rule to explore with examples:</p>
+        <div id="law-buttons" class="law-grid"></div>
+        <button class="back-btn">← Back</button>
+      </div>
+    </section>
+
+    <!-- LESSON DETAILS -->
+    <section id="lesson-details" class="screen fade-in">
+      <div class="center-box">
+        <h2 id="law-name"></h2>
+        <div id="example-text"></div>
+        <div class="lesson-controls">
+          <button id="prev-example" class="secondary">◀ Previous</button>
+          <button id="next-example" class="primary">Next ▶</button>
+        </div>
+        <button class="back-btn">← Back</button>
+      </div>
+    </section>
+
+    <!-- GAME SCREEN -->
+    <section id="level-screen" class="screen fade-in">
+      <div class="center-box">
+        <div class="game-header">
+          <div class="health-bar-container">
+            <div id="health-bar"></div>
+          </div>
+          <span id="health-text">Progress: 0 / 50</span>
+        </div>
+
+        <h2 id="level-title">Level 1</h2>
+        <p id="instructions">Identify which law of exponent was applied:</p>
+
+        <div id="problem-container">
+          <h3 id="problem">a<sup>3</sup> × a<sup>2</sup></h3>
+        </div>
+
+        <div id="problem-box">
+          <div id="problem"></div>
+          <div id="answer" style="margin-top: 10px; font-weight: bold"></div>
+        </div>
+
+        <div id="choices-container"></div>
+        <p id="feedback"></p>
+
+        <button id="next-btn" class="primary hidden">Next ▶</button>
+        <button class="back-btn">← Home</button>
+      </div>
+    </section>
+
+    <!-- HISTORY SCREEN -->
+    <section id="history-screen" class="screen fade-in">
+      <div class="center-box">
+        <h1>📜 Game History</h1>
+        <ul id="history-list"></ul>
+        <button id="clear-history" class="danger">🗑 Clear History</button>
+        <button class="back-btn">← Home</button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

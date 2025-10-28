@@ -1,0 +1,226 @@
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #1976d2;
+  --primary-light: #42a5f5;
+  --accent: #66bb6a;
+  --danger: #ef5350;
+  --text: #1a1a1a;
+  --bg: linear-gradient(135deg, #e3f2fd, #f1f8e9);
+  --card-bg: #ffffff;
+  --radius: 16px;
+  --shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  --transition: 0.3s ease;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* === NAVBAR === */
+#navbar {
+  background: var(--primary);
+  color: #fff;
+  width: 100%;
+  text-align: center;
+  padding: 16px 0;
+  font-size: 1.4rem;
+  box-shadow: var(--shadow);
+  letter-spacing: 1px;
+}
+
+/* === SCREENS === */
+.screen {
+  display: none;
+  width: 100%;
+  max-width: 700px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+.screen.active {
+  display: flex;
+}
+.center-box {
+  background: var(--card-bg);
+  padding: 40px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  width: 100%;
+  animation: fadeIn 0.6s ease;
+}
+
+/* === TYPOGRAPHY === */
+h1,
+h2 {
+  margin-bottom: 15px;
+  color: var(--primary);
+}
+.subtitle {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+/* === BUTTONS === */
+button {
+  border-radius: var(--radius);
+  padding: 12px 22px;
+  margin: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: 500;
+}
+
+.primary {
+  background: var(--primary);
+  color: #fff;
+}
+.primary:hover {
+  background: var(--primary-light);
+  transform: scale(1.05);
+}
+
+.secondary {
+  background: #fff;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+.secondary:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.danger {
+  background: var(--danger);
+  color: #fff;
+}
+.danger:hover {
+  background: #d32f2f;
+}
+
+.back-btn {
+  background: #f0f0f0;
+  color: #333;
+  width: 100%;
+  margin-top: 25px;
+}
+.back-btn:hover {
+  background: #ddd;
+}
+
+/* === GAME === */
+.game-header {
+  margin-bottom: 20px;
+}
+.health-bar-container {
+  background: #e0e0e0;
+  border-radius: 30px;
+  height: 20px;
+  overflow: hidden;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+#health-bar {
+  width: 0%;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.4s ease;
+}
+#health-text {
+  font-size: 0.95rem;
+  margin-top: 10px;
+  color: #333;
+}
+
+#problem-container {
+  margin: 35px 0 25px;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+#choices-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#choices-container button {
+  transition: all 0.3s;
+}
+#choices-container button.correct {
+  background: var(--accent);
+  color: white;
+  box-shadow: 0 0 12px rgba(102, 187, 106, 0.8);
+}
+#choices-container button.wrong {
+  background: var(--danger);
+  color: white;
+  opacity: 0.8;
+}
+
+#feedback {
+  margin-top: 18px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* === LESSON === */
+.law-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.lesson-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* === HISTORY === */
+#history-list {
+  list-style: none;
+  margin-top: 15px;
+}
+#history-list li {
+  background: #fff;
+  border-left: 5px solid var(--primary);
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+#history-list li small {
+  color: #777;
+}
+
+/* === ANIMATIONS === */
+.fade-in {
+  animation: fadeIn 0.4s ease;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
